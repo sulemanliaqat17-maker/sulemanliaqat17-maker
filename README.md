@@ -24,8 +24,8 @@ I'm an AI/ML engineer. I train models, test them on data they have never seen, a
 
 ```mermaid
 flowchart LR
-  A[Understand the problem] --> B[Clean the data] --> C[Build features] --> D[Train and compare] --> E[Test on unseen data] --> F[Ship it]
-  E -- not good enough --> B
+  A[Clean the data] --> B[Train and compare] --> C[Test on unseen data] --> D[Ship it]
+  C -- not good enough --> A
 ```
 
 - **Start simple.** A clear baseline comes first. A bigger model has to beat it.

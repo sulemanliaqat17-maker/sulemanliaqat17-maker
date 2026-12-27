@@ -1,6 +1,6 @@
 <a href="https://muhammad-suleman-ai.vercel.app"><img src="assets/header.svg" alt="Muhammad Suleman, AI/ML engineer and full-stack developer" width="100%"></a>
 
-<p align="center"><b><a href="https://muhammad-suleman-ai.vercel.app">Portfolio</a></b> &nbsp;·&nbsp; <b><a href="https://www.linkedin.com/in/m-suleman-202414275">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/sulemanliaqat17-maker?tab=repositories">Repositories</a></b> &nbsp;·&nbsp; <b><a href="https://muhammad-suleman-ai.vercel.app/#contact">Get in touch</a></b></p>
+<p align="center"><b><a href="https://muhammad-suleman-ai.vercel.app">Portfolio</a></b> &nbsp;·&nbsp; <b><a href="https://www.linkedin.com/in/muhammad-suleman-202414275">LinkedIn</a></b> &nbsp;·&nbsp; <b><a href="https://github.com/sulemanliaqat17-maker?tab=repositories">Repositories</a></b> &nbsp;·&nbsp; <b><a href="https://muhammad-suleman-ai.vercel.app/#contact">Get in touch</a></b></p>
 
 I'm an AI/ML engineer. I train models, test them on data they have never seen, and build the software that puts them in people's hands.
 
